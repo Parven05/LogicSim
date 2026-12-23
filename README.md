@@ -1,24 +1,49 @@
-![Status](https://badgen.net/badge/Status/Release/orange?icon=github)
-![Engine](https://badgen.net/badge/Engine/Unity/blue)
-![License](https://badgen.net/badge/license/GNU/green)
+# LogicSim
 
-## **Simple Logic Gate Simulator**
-![gate](https://github.com/user-attachments/assets/09a52a72-5c4b-48fb-ac20-b2d8792ae1f8)
+[![AI-DECLARATION: assist](https://img.shields.io/badge/䷼%20AI--DECLARATION-assist-fef9c3?labelColor=fef9c3)](https://ai-declaration.md)
+[![Maintenance: inactive](https://img.shields.io/badge/maintenance-inactive-orange)](#project-status)
 
-LogicSim is a simple logic gate simulator is developed using Unity and is designed for educational purposes, helping users understand the basics of digital logic circuits.
+A 2D logic gate simulator made in Unity for learning digital circuits. It builds on [NodeLogic](https://github.com/MaximovInk/NodeLogic) by MaximovInk and provides an interactive circuit workspace.
 
-Features:
+![LogicSim preview](https://github.com/user-attachments/assets/09a52a72-5c4b-48fb-ac20-b2d8792ae1f8)
 
-- Drag and drop gates onto the workspace for easy circuit building.
-- Click input/output nodes to draw and connect wires between gates.
-- Supports multiple logic gates like AND, OR, NOT, NAND, NOR, XOR, and XNOR.
-- Interactive inputs/outputs including toggle buttons and RGB indicators.
-- Zoom with right-click scroll and clear all with a single button click.
+## Features
 
-## **Official Release:**
-Made for Web
+- Interactive gate placement and wire connections
+- AND, OR, NOT, NAND, NOR, XOR and XNOR gates
+- Toggle buttons, push buttons and RGB displays
+- Camera panning, zoom and circuit clearing
+- JSON circuit save and load
 
-[![Itch_Banner](https://github.com/user-attachments/assets/13fecf6b-cca1-44b0-8b63-d69e96809f8b)](https://parven.itch.io/logic-sim)
+## Getting started
 
-## **Source:**
-https://github.com/MaximovInk/NodeLogic
+Requires Unity 6000.1.5f1.
+
+1. Clone this repository and open its root folder in Unity Hub.
+2. Let Unity restore the project packages and open [SampleScene.unity](Assets/Scenes/SampleScene.unity).
+3. Enter Play mode.
+
+Play the [web release](https://parven.itch.io/logic-sim).
+
+Follow the [setup guide](docs/getting-started.md) for detailed instructions.
+
+## Documentation
+
+| Guide | Description |
+| --- | --- |
+| [Getting started](docs/getting-started.md) | Unity setup, web release and workspace controls |
+| [Architecture](docs/architecture.md) | Nodes, connectors, workspace and scene structure |
+| [Circuit simulation](docs/circuit-simulation.md) | Logic evaluation, signal propagation and save files |
+| [Limitations](docs/limitations.md) | Circuit updates, persistence and code organization |
+
+## Project status
+
+Active development and maintenance have ended. The source code and documentation remain available for learning and reference. Feel free to fork and improve the project under its license.
+
+## AI declaration
+
+The project was developed without AI assistance. AI was used only for documentation. See the [AI declaration](AI-DECLARATION.md) for details.
+
+## License
+
+Licensed under the [GNU General Public License v3.0](LICENSE).
