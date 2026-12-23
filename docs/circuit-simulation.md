@@ -20,7 +20,7 @@ A [ToggleButton](../Assets/Scripts/Nodes/ToggleButton.cs) flips its output when 
 
 ## Signal propagation
 
-When an output changes, [PointOut.OnCircuitChanged()](../Assets/Scripts/PointOut.cs) compares its value with each connected input and forwards the new value. The input calls its parent node's OnCircuitChange method. A gate computes its result and notifies its output points.
+When an output changes, the [PointOut.OnCircuitChanged()](../Assets/Scripts/PointOut.cs) method compares its value with the value of each connected input and forwards the new value. Then, the input calls the OnCircuitChange method of its parent node. A gate computes its result and notifies its output points.
 
 For example, connect two toggles to an AND gate and its output to a display input. Turning both toggles on changes the output to true. Switching off either toggle changes the output to false.
 

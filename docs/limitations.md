@@ -11,7 +11,7 @@
 ## Persistence
 
 - Save files identify gate types by their prefab-array index. Reordering or removing prefabs can make older files incompatible.
-- Loading assumes the saved node and connector indices are valid. An invalid or incompatible JSON file can fail partway through reconstruction.
-- File operations use Application.dataPath, which may be unwritable or unsuitable for persistent storage in exported builds, particularly the web release.
+- Loading assumes that the saved node and connector indices are valid. If the JSON file is invalid or incompatible, it can fail partway through reconstruction.
+- File operations use Application.dataPath, which may not be writable or suitable for persistent storage in exported builds, especially the web release.
 
 See [circuit simulation](circuit-simulation.md) for the data and update flow.

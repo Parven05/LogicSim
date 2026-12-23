@@ -21,7 +21,7 @@ LogicSim represents a circuit as a set of Unity objects connected by references 
 ## Editing lifecycle
 
 1. A workspace UI button calls SpawnNode with an index into the configured prefab array.
-2. A node discovers its child input and output points during initialization.
+2. A node finds its child input and output points during initialization.
 3. MainManager raycasts in the workspace to select and drag nodes or connectors.
 4. A connection updates the input's source reference and the output's list of recipients.
 5. Signal updates propagate through connected nodes when their values change.
