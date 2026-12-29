@@ -44,4 +44,4 @@ Use the workspace controls to spawn gates. Hold the left mouse button and drag a
 | Missing package or scripts | Allow the Package Manager to restore dependencies and inspect the Console. |
 | Blank scene or missing UI | Open the configured scene, enter Play mode and check component references in the Inspector. |
 
-Continue with the [architecture guide](architecture.md).
+Avoid feedback loops such as connecting an inverter to itself. They can crash the simulator. Saving may be unavailable in the web build.
