@@ -8,4 +8,4 @@ Open [SampleScene.unity](Assets/Scenes/SampleScene.unity) in Unity 6000.1.5f1 an
 
 I wrote the original code by hand without AI. [AI use](AI-DECLARATION.md) was limited to documentation.
 
-Archived · [GPL-3.0](LICENSE)
+<sub>Archived · [GPL-3.0](LICENSE)</sub>
